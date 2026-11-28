@@ -1,0 +1,18 @@
+{
+  "vertices": 19024,
+  "source_triangles": 38020,
+  "exported_triangles": 38020,
+  "discarded_degenerate": 0,
+  "dimensions_m": [
+    2.2,
+    6.0,
+    1.94
+  ],
+  "source_origin_shift_m": [
+    0.0,
+    0.0,
+    -0.97
+  ],
+  "static": true,
+  "original_materials_preserved": false
+}
